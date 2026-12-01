@@ -8,7 +8,7 @@ on:
       - '**'
 env:
   DIR_TESTS: /tmp/tests-sales-bonus
-  REP_TESTS: https://practicum.gitlab.yandexcloud.net/Yandex-Practicum/tests-smart-table.git
+  REP_TESTS: https://practicum.gitlab.yandexcloud.net/Yandex-Practicum/tests-sales-bonus
   REPO: ${{ github.event.repository.name }}
 jobs:
   tests:
