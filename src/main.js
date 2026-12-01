@@ -20,7 +20,7 @@ function calculateSimpleRevenue(purchase, _product) {
  */
 function calculateBonusByProfit(index, total, seller) {
     // @TODO: Расчет бонуса от позиции в рейтинге
-    const { profit } = seller; //То же самое, что const profit = seller.profit, т.е. получаем свойства profit из объекта seller
+    const { profit } = seller; //Получаем свойства profit из объекта seller
 
     if(index === 0) {
         BonusByProfit = profit * 0.15;
