@@ -46,8 +46,22 @@ function analyzeSalesData(data, options) {
         || !Array.isArray(data.sellers)
         || data.sellers.length === 0
     ) {
-        throw new Error('Некорректные входные данные');
+        throw new Error('Некорректные входные данные о продавце');
     } 
+
+    if (!data
+        || !Array.isArray(data.products)
+        || data.sellers.length === 0
+    ) {
+        throw new Error('Некорректные входные данные о товаре');
+    }  
+    
+    if (!data
+        || !Array.isArray(data.purchase_records)
+        || data.sellers.length === 0
+    ) {
+        throw new Error('Некорректные входные данные о продажах');
+    }     
 
     // @TODO: Проверка наличия опций
     const { calculateRevenue, calculateBonus } = options; // Сюда передадим функции для расчётов
